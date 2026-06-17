@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>تواصل معنا — شركة الشاملة للصناعات الهندسية</title>
+    <meta name="description" content="تواصل مع شركة الشاملة للصناعات الهندسية - نحن هنا للإجابة عن أسئلتك." />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <img src="https://via.placeholder.com/140x56?text=Logo" alt="logo">
+          <div>
+            <div>الشاملة</div>
+            <div class="muted">الصناعات الهندسية</div>
+          </div>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="products.html">منتجات</a>
+          <a href="gallery.html">معرض</a>
+          <a href="contact.html" class="active">تواصل</a>
+        </nav>
+      </header>
+
+      <section>
+        <h1>تواصل معنا</h1>
+        <p class="muted" style="margin-bottom:24px">نحن هنا لمساعدتك. تواصل معنا عبر النموذج أدناه أو استخدم طرق التواصل المباشرة.</p>
+
+        <div class="two-col">
+          <div>
+            <div class="card">
+              <h3>معلومات التواصل</h3>
+              <div style="margin-bottom:16px">
+                <p style="margin:0;font-weight:600">الهاتف</p>
+                <p style="margin:4px 0;color:var(--accent)"><a href="tel:+218928859590" style="color:var(--accent);text-decoration:none">+218 92 885 9590</a></p>
+              </div>
+              <div style="margin-bottom:16px">
+                <p style="margin:0;font-weight:600">البريد الإلكتروني</p>
+                <p style="margin:4px 0;color:var(--accent)"><a href="mailto:info@shaamilah.ly" style="color:var(--accent);text-decoration:none">info@shaamilah.ly</a></p>
+              </div>
+              <div style="margin-bottom:16px">
+                <p style="margin:0;font-weight:600">الموقع</p>
+                <p style="margin:4px 0;color:var(--muted)">مصراتة، ليبيا</p>
+              </div>
+              <div style="margin-bottom:0">
+                <p style="margin:0;font-weight:600">ساعات العمل</p>
+                <p style="margin:4px 0;color:var(--muted)">السبت - الخميس: 08:00 - 18:00</p>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:12px">
+              <h3>خريطة الموقع</h3>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3342.9877876476753!2d15.32589!3d32.36436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1391c84f0000%0001%3A0x0!2zMzLCsDIxJzUxLjAiTiAxNcKwMTknNDUuOCJF!5e0!3m2!1sar!2sly!4v1234567890" width="100%" height="300" style="border:0;border-radius:8px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <aside>
+            <div class="contact">
+              <h3>نموذج الطلب</h3>
+              <form method="post" action="https://formspree.io/f/YOUR_FORM_ID" onsubmit="return handleSubmit(this)">
+                <label for="name">الاسم الكامل</label>
+                <input id="name" name="name" type="text" placeholder="أدخل اسمك" required>
+
+                <label for="email">البريد الإلكتروني</label>
+                <input id="email" name="email" type="email" placeholder="your@email.com" required>
+
+                <label for="phone">رقم الهاتف</label>
+                <input id="phone" name="phone" type="tel" placeholder="+218 9..." required>
+
+                <label for="product">المنتج / الخدمة</label>
+                <select id="product" name="product" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:6px;margin-bottom:12px;font-family:inherit;font-size:14px">
+                  <option value="">-- اختر --</option>
+                  <option value="بوابات حديدية">بوابات حديدية</option>
+                  <option value="سلالم معدنية">سلالم معدنية</option>
+                  <option value="درابزين وسياج">درابزين وسياج</option>
+                  <option value="هياكل معدنية">هياكل معدنية</option>
+                  <option value="أنظمة التهوية">أنظمة التهوية</option>
+                  <option value="منتج مخصص">منتج مخصص</option>
+                </select>
+
+                <label for="message">الرسالة / الطلب</label>
+                <textarea id="message" name="message" rows="5" placeholder="أخبرنا عن احتياجاتك..."></textarea>
+
+                <button type="submit">إرسال الطلب</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        © 2026 الشاملة للصناعات الهندسية — جميع الحقوق محفوظة
+      </footer>
+    </div>
+
+    <script>
+      function handleSubmit(form) {
+        // Placeholder for form handling
+        // You can replace the form action with your own backend service
+        alert('شكراً لتواصلك! سنقوم بالرد عليك قريباً.');
+        form.reset();
+        return false;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>شركة الشاملة — الشاملة للصناعات الهندسية</title>
+    <meta name="description" content="الشاملة للصناعات الهندسية — منتجات هندسية بجودة عالية. اطلب عرض سعر الآن." />
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+      :root{
+        --bg:#f7f9fb; --card:#ffffff; --accent:#ff7a18; --steel:#1f2937; --muted:#6b7280;
+      }
+      *{box-sizing:border-box}
+      body{font-family:'Cairo', sans-serif;margin:0;background:var(--bg);color:var(--steel);line-height:1.5}
+      .container{max-width:1100px;margin:0 auto;padding:24px}
+      header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+      .logo{display:flex;align-items:center;gap:12px}
+      .logo img{height:56px}
+      nav a{margin-left:16px;color:var(--steel);text-decoration:none;font-weight:600}
+
+      .hero{background:linear-gradient(90deg, rgba(31,41,55,0.9), rgba(31,41,55,0.7)), url('https://via.placeholder.com/1600x600?text=Factory+Hero') center/cover no-repeat;color:#fff;padding:64px 24px;border-radius:8px}
+      .hero .title{font-size:32px;margin:0 0 8px;font-weight:800}
+      .hero .subtitle{color:rgba(255,255,255,0.9);margin-bottom:20px}
+      .cta{background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700}
+
+      .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+      .card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(31,41,55,0.06)}
+      .card img{width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:12px}
+      .card h3{margin:0 0 8px;font-size:18px}
+      .muted{color:var(--muted);font-size:14px}
+
+      .two-col{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:24px}
+      .contact{background:var(--card);padding:16px;border-radius:8px}
+      .contact label{display:block;margin-bottom:6px;font-weight:600}
+      .contact input,.contact textarea{width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:6px;margin-bottom:12px;font-family:inherit}
+      .contact button{background:var(--steel);color:#fff;padding:10px 14px;border-radius:8px;border:none;font-weight:700}
+
+      footer{text-align:center;color:var(--muted);margin-top:28px;padding:24px 0}
+
+      @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}}
+      @media (max-width:600px){.grid{grid-template-columns:1fr}.hero{padding:36px}.hero .title{font-size:24px}}
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"LocalBusiness",
+      "name":"الشاملة للصناعات الهندسية",
+      "alternateName":"Al-Shaamilah Engineering Industries",
+      "url":"https://highdoor.ly/",
+      "telephone":"+218928859590",
+      "address":{"@type":"PostalAddress","addressLocality":"مصراتة","addressCountry":"LY"}
+    }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <img src="https://via.placeholder.com/140x56?text=Logo" alt="logo">
+          <div>
+            <div style="font-weight:800">الشاملة</div>
+            <div class="muted" style="font-size:13px">الصناعات الهندسية والتصدير والاستيراد</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#contact">اتصل بنا</a>
+          <a href="#products">منتجات</a>
+          <a href="#about">من نحن</a>
+        </nav>
+      </header>
+
+      <section class="hero" aria-label="hero">
+        <h1 class="title">شركة الشاملة — التميز في كل منتج هندسي</h1>
+        <p class="subtitle">تصنيع، استيراد وتصدير منتجات هندسية عالية الجودة تناسب مشاريع البناء والصناعات.</p>
+        <a class="cta" href="#contact">اطلب عرض سعر</a>
+      </section>
+
+      <section id="products">
+        <h2 style="margin-top:20px">منتجاتنا</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="https://via.placeholder.com/600x400?text=Product+1" alt="منتج 1">
+            <h3>بوابة حديدية</h3>
+            <p class="muted">وصف قصير للبوابة — أبعاد، وزن، مادة.</p>
+          </article>
+          <article class="card">
+            <img src="https://via.placeholder.com/600x400?text=Product+2" alt="منتج 2">
+            <h3>سلالم معدنية</h3>
+            <p class="muted">وصف قصير للسلالم — متانة ومواصفات.</p>
+          </article>
+          <article class="card">
+            <img src="https://via.placeholder.com/600x400?text=Product+3" alt="منتج 3">
+            <h3>درابزين</h3>
+            <p class="muted">وصف قصير للدرابزين — تشطيب ومقاسات.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="two-col" style="align-items:start">
+        <div>
+          <h2 id="about">من نحن</h2>
+          <div class="card">
+            <p>شركة الشاملة متخصصة في تصنيع المنتجات الهندسية وتقديم حلول مخصصة للمشاريع الصناعية والسكنية. خبرة سنوات في التصنيع، التصدير والاستيراد مع التركيز على الجودة والالتزام بالمواعيد.</p>
+            <p class="muted">الموقع: مصراتة — ساعات العمل: السبت-الخميس 08:00-18:00</p>
+          </div>
+        </div>
+
+        <aside class="contact" id="contact">
+          <h3>اطلب عرض سعر</h3>
+          <form method="post" action="#" onsubmit="alert('نموذج تجريبي — استبدل action بخدمة معالجة');return false;">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" placeholder="الاسم الكامل" required>
+
+            <label for="phone">الهاتف</label>
+            <input id="phone" name="phone" type="tel" placeholder="+218 9..." required>
+
+            <label for="message">الطلب / تفاصيل المنتج</label>
+            <textarea id="message" name="message" rows="5" placeholder="اكتب تفاصيل الطلب"></textarea>
+
+            <button type="submit">أرسل الطلب</button>
+          </form>
+
+          <div style="margin-top:12px;font-size:14px;color:var(--muted)">
+            <div>هاتف: +218 92 885 9590</div>
+            <div>البريد: info@shaamilah.ly</div>
+          </div>
+        </aside>
+      </section>
+
+      <footer>
+        © 2026 الشاملة للصناعات الهندسية — جميع الحقوق محفوظة
+      </footer>
+    </div>
+  </body>
+</html>
